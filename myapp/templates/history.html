@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head>
+    <title>History</title>
+</head>
+<body>
+    <h1>History</h1>
+    <table border="1" cellpadding="5">
+        <tr>
+            <th>Input</th>
+            <th>Output</th>
+            <th>Token Count</th>
+            <th>Time</th>
+        </tr>
+        {% for row in rows %}
+        <tr>
+            <td>{{ row[0] }}</td>
+            <td>{{ row[1] }}</td>
+            <td>{{ row[2] }}</td>
+            <td>{{ row[3] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <br>
+    <a href="{{ url_for('main.index') }}">Back</a>
+</body>
+</html>
